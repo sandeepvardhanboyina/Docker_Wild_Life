@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en" xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Wild Forest Simulation</title>
+    <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+    <header>
+        <h1>Wild Forest Simulation</h1>
+    </header>
+
+    <div class="forest-container">
+        <!-- Sun/Moon or Sky features could go here -->
+        <div class="sky"></div>
+
+        <!-- Trees Layer 1 (Background) -->
+        <div class="trees-layer back-trees">
+            <!-- Repeated Tree SVGs -->
+            <svg class="tree tree-bg" viewBox="0 0 100 100" style="left: 10%;">
+                <path d="M50 10 L10 90 L90 90 Z" fill="#2d5a27" />
+                <rect x="45" y="90" width="10" height="10" fill="#3e2723" />
+            </svg>
+            <svg class="tree tree-bg" viewBox="0 0 100 100" style="left: 30%;">
+                <path d="M50 10 L10 90 L90 90 Z" fill="#2d5a27" />
+                <rect x="45" y="90" width="10" height="10" fill="#3e2723" />
+            </svg>
+            <svg class="tree tree-bg" viewBox="0 0 100 100" style="left: 70%;">
+                <path d="M50 10 L10 90 L90 90 Z" fill="#2d5a27" />
+                <rect x="45" y="90" width="10" height="10" fill="#3e2723" />
+            </svg>
+        </div>
+
+        <!-- Animals -->
+        <div class="animal-container">
+            <!-- Lion -->
+            <div class="animal lion" title="Lion">
+                <svg viewBox="0 0 100 100" width="120" height="120">
+                     <circle cx="50" cy="50" r="40" fill="#DAA520" /> <!-- Mane -->
+                     <circle cx="50" cy="50" r="30" fill="#F4C430" /> <!-- Face -->
+                     <circle cx="40" cy="45" r="5" fill="black" /> <!-- Eye -->
+                     <circle cx="60" cy="45" r="5" fill="black" /> <!-- Eye -->
+                     <path d="M45 60 Q50 70 55 60" stroke="black" fill="transparent"/> <!-- Mouth -->
+                </svg>
+            </div>
+
+            <!-- Tiger -->
+            <div class="animal tiger" title="Tiger">
+                <svg viewBox="0 0 100 100" width="130" height="130">
+                    <ellipse cx="50" cy="50" rx="45" ry="35" fill="#FF8C00" /> <!-- Body -->
+                    <path d="M50 20 L40 50 L60 50 Z" fill="black" opacity="0.5"/> <!-- Stripes -->
+                    <circle cx="35" cy="40" r="4" fill="black" />
+                    <circle cx="65" cy="40" r="4" fill="black" />
+                </svg>
+            </div>
+
+            <!-- Elephant -->
+            <div class="animal elephant" title="Elephant">
+                <svg viewBox="0 0 120 100" width="150" height="150">
+                    <path d="M20 40 Q40 10 90 40 Q110 50 110 80 L100 80 L100 90 L80 90 L80 80 L40 80 L40 90 L20 90 L20 60 Q10 70 10 50 Z" fill="#78909c" />
+                    <circle cx="95" cy="40" r="3" fill="black" />
+                </svg>
+            </div>
+        </div>
+
+        <!-- Trees Layer 2 (Foreground) -->
+        <div class="trees-layer front-trees">
+            <svg class="tree tree-fg" viewBox="0 0 100 100" style="left: 5%;">
+                <path d="M50 0 L0 100 L100 100 Z" fill="#1b5e20" />
+                <rect x="40" y="90" width="20" height="10" fill="#3e2723" />
+            </svg>
+            <svg class="tree tree-fg" viewBox="0 0 100 100" style="left: 85%;">
+                <path d="M50 0 L0 100 L100 100 Z" fill="#1b5e20" />
+                <rect x="40" y="90" width="20" height="10" fill="#3e2723" />
+            </svg>
+             <svg class="tree tree-fg" viewBox="0 0 100 100" style="left: 45%;">
+                <path d="M50 0 L0 100 L100 100 Z" fill="#1b5e20" />
+                <rect x="40" y="90" width="20" height="10" fill="#3e2723" />
+            </svg>
+        </div>
+    </div>
+
+    <footer>
+        <p>Java + Docker Demo Project</p>
+    </footer>
+
+    <script src="/js/script.js"></script>
+</body>
+</html>

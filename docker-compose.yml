@@ -1,0 +1,8 @@
+version: '3.8'
+services:
+  forest-app:
+    build: .
+    ports:
+      - "5000:5000"
+    container_name: forest-wildlife-app
+    restart: always
